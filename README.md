@@ -62,8 +62,8 @@ El cuaderno sigue estos apartados:
 
 | Modelo | Opciones por defecto | Tras el ajuste |
 |---|---|---|
-| Naive Bayes | — | 0,959 |
-| Regresión logística | — | **0,969** (`C=100`) |
+| Naive Bayes | 0,929 | 0,959 |
+| Regresión logística | 0,940 | **0,969** (`C=100`) |
 | Random Forest | 0,954 | 0,956 |
 
 Con las opciones por defecto ganaba Random Forest; tras el ajuste ganó la regresión logística, que además es rápida y permite ver el peso de cada palabra.
