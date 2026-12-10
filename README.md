@@ -53,7 +53,7 @@ El cuaderno sigue estos apartados:
 
 ### Decisiones destacadas
 
-- **El test no se toca hasta el apartado 8.** Los modelos se comparan y se ajustan solo con validación cruzada sobre el entrenamiento, para que la nota final no sea optimista.
+- Los modelos se comparan y se ajustan solo con validación cruzada sobre el entrenamiento, para que la nota final no sea optimista.
 - **TF-IDF dentro del `Pipeline`.** El vocabulario se aprende únicamente con los correos de entrenamiento de cada partición.
 - **Del remitente y las cabeceras solo se usa el asunto.** Así el modelo no aprende de qué fuente se recopiló cada correo.
 - **El F1 es la métrica para elegir modelo.** La *accuracy* no basta: decir siempre "ham" ya acierta un 69 %.
